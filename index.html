@@ -1,0 +1,127 @@
+
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sing in</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100dvh;
+            overflow: hidden;
+            user-select: none;
+            background: linear-gradient(135deg, #121212 0%, #1a1a2e 100%);
+            background-size: cover;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.09);
+            border-radius: 1rem;
+            z-index: 1;
+            position: relative;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0px 4px 30px rgba(0,0,0,0.2);
+            padding: 30px;
+            width: 90%;
+            max-width: 500px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px); 
+            transition: all 0.5s ease-in-out;
+        }
+        .glass:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 8px 40px rgba(0,0,0,0.3);
+            filter: brightness(130%);
+        }
+        .glass h1 {
+            color: #fff;
+            font-size: 600;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+        }
+        form {
+            display: flex;
+            gap: 15px;
+            flex-direction: column;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        label {
+            text-align: left;
+            font-size: 0.9rem;
+            display: block;
+            color: rgba(255,255,255,0.8);
+        }
+        #name,#email,#password {
+            padding: 12px 15px;
+            border: 1px solid rgba(255,255,255,0.2);
+            background: rgba(255,255,255,0.05);
+            border-radius: 8px;
+            outline: none;
+            color: cyan;
+            font-size: 1rem;
+            width: 100%;
+            transition: all 0.3s ease-in-out;
+            text-align: left;
+        }
+        #name:focus,#email:focus,#password:focus {
+            border-color: rgba(255,255,255,0.8);
+            background-color: rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+            box-shadow: 0 4px 30px rgba(0,0,0,0.2);
+        }
+        .button-link {
+            border: none;
+            transition: all 0.3s ease-in-out;
+            border-radius: 8px;
+            color: #fff;
+            cursor: pointer;
+            font-weight: bold;
+            padding: 12px 20px;
+            background: linear-gradient(135deg, #ff6b6b 0%, #f0932b 100%); 
+            font-size: 1.2rem;
+            text-decoration: none;
+        }
+        .button-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+            margin-top: 15px;
+
+        }
+        p a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+        }
+        p a:hover {
+            text-decoration: underline
+        }
+    </style>
+</head>
+<body>
+    <div class="glass">
+        <h1>Sing in</h1>
+        <form method="post">
+            <label for="name">: Enter you name</label>
+            <input type="text" id="name" placeholder=": Enter you name" name="name" required>
+            <label for="email">: Enter you email</label>
+            <input type="email" id="email" placeholder=": Enter you email" name="email" required>
+            <label for="password">: Enter you password</label>
+            <input type="password" id="password" placeholder=": Enter you password" name="password" required>
+            <a href="indext.html" class="button-link">Sign In</a>
+        </form>
+        <p>Don't have an account? <a href="tamrin.html" type="submit">Log in</a></p>
+    </div>
+</body>
